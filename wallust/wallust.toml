@@ -1,0 +1,6 @@
+[templates]
+sway.template = '/home/bilele/.config/sway/wallust/templates/colors-sway'
+sway.target = '/home/bilele/.config/sway/colors-sway'
+
+foot.template = '/home/bilele/.config/sway/wallust/templates/colors-foot.ini'
+foot.target = '/home/bilele/.config/sway/colors-foot.ini'

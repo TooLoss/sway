@@ -1,0 +1,21 @@
+set $wallpaper "/home/bilele/.local/share/wallpapers/joseph-feely-screenshot-2026-12-12-184030.jpg"
+set $background #17191A
+set $foreground #FAF3F2
+set $cursor #D3B5B0
+
+set $color0 #3E4041
+set $color1 #466B70
+set $color2 #AC766E
+set $color3 #979783
+set $color4 #E8A847
+set $color5 #A9CDE0
+set $color6 #F2DEDB
+set $color7 #F0E6E5
+set $color8 #A8A1A0
+set $color9 #466B70
+set $color10 #AC766E
+set $color11 #979783
+set $color12 #E8A847
+set $color13 #A9CDE0
+set $color14 #F2DEDB
+set $color15 #F0E6E5
