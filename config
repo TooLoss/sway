@@ -241,7 +241,7 @@ bar {
         statusline $foreground
         separator  $color8
 
-        focused_workspace  $color4     $color4      $background
+        focused_workspace  $color5     $color5      $background
         active_workspace   $color8     $color8      $foreground
         inactive_workspace $background $background  $foreground
         urgent_workspace   $color1     $color1      $background
@@ -251,7 +251,7 @@ bar {
 exec_always ~/.config/sway/random-wal.sh
 
 # gap
-gaps inner 8
+gaps inner 4
 gaps outer 4
 
 include /etc/sway/config.d/*
